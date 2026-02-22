@@ -2,5 +2,6 @@ Welcome to the group-42-backend wiki!
 
 # ERD
 
-<img width="1181" height="1165" alt="image" src="https://github.com/user-attachments/assets/c678e823-f4eb-4f42-8036-a6b89a37e87d" />
+<img width="945" height="932" alt="image" src="https://github.com/user-attachments/assets/78b4635e-fe2a-4a59-8a94-d9b39b7f7d34" />
+
 
